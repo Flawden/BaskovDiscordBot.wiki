@@ -1,4 +1,4 @@
-![kandinsky-download-1728727350532 (1)](https://github.com/user-attachments/assets/0085dfda-3bb6-4b1a-bda3-67f6fc38dd96)
+![Bascov discord bot](https://github.com/user-attachments/assets/ecd8570e-bada-4349-bfdb-c12366974b8b)
 
 # Оглавление
 
