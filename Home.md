@@ -1,9 +1,10 @@
+![kandinsky-download-1728727350532 (1)](https://github.com/user-attachments/assets/0085dfda-3bb6-4b1a-bda3-67f6fc38dd96)
+
 # Оглавление
 
 1) [Что такое BascovDiscordBot](#whatIsTj)
 2) [Основные функции](#features)
 3) [Стек используемых технологий](#usingStack) 
-
 
 ## <a name="whatIsTj">Что такое Team-Job сервис</a> 
 
